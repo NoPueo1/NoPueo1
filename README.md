@@ -66,8 +66,12 @@
 
 ### 📊 Estadísticas de GitHub
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NoPueo1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estadísticas de GitHub de NoPueo1" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NoPueo1&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" height="165" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=NoPueo1&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de GitHub de NoPueo1" height="165" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=NoPueo1&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" height="165" />
+</div>
+<br/>
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=NoPueo1&theme=tokyonight&hide_border=true" alt="Racha de GitHub de NoPueo1" height="165" />
 </div>
 
 ---
