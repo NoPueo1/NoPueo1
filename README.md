@@ -15,7 +15,7 @@ Me gusta trabajar tanto en el backend y modelado de datos como armando aplicacio
 - **[VaProWEB](https://github.com/NoPueo1/VaProWEB)** — Tienda web fullstack de videojuegos con carrito, boletas, panel de administración y autenticación JWT (React, TypeScript, Spring Boot, PostgreSQL).
 - **[sistema-cotizacion-microservicios](https://github.com/NoPueo1/sistema-cotizacion-microservicios)** — Práctica de arquitectura en microservicios con Spring Cloud Gateway, OpenFeign y bases de datos separadas por servicio (Java, Spring Boot, MySQL).
 - **[SpringEduManager](https://github.com/NoPueo1/SpringEduManager)** — Sistema académico para gestión de cursos, alumnos y calificaciones con control de roles (Spring Boot, Spring Security, JPA).
-- **[LandingPageSatori-](https://github.com/NoPueo1/LandingPageSatori-)** y **[Landing-Dtodito](https://github.com/NoPueo1/Landing-Dtodito)** — Catálogos web con armado de pedido directo a WhatsApp para locales gastronómicos en Quillón (Next.js, TypeScript, Tailwind CSS).
+- **[LandingPageSatori](https://github.com/NoPueo1/LandingPageSatori)** y **[Landing-Dtodito](https://github.com/NoPueo1/Landing-Dtodito)** — Catálogos web con armado de pedido directo a WhatsApp para locales gastronómicos en Quillón (Next.js, TypeScript, Tailwind CSS).
 - **[perforaciones-web](https://github.com/NoPueo1/perforaciones-web)** — Sitio web informativo y de contacto para empresa local de perforación de pozos (React, TypeScript, Vite).
 
 ### Contacto
